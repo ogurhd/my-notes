@@ -41,7 +41,8 @@ Nya
 - [Хельсинки](sections/sec_my4cb0z7_tbdlqs/note_my4cdghe_cy79kk.md)
 - [Шанхай](sections/sec_my4cb0z7_tbdlqs/note_my4cd14j_owrjfd.md)
 
-### [Планы](sections/sec_my4fcmcn_8luywt/_section.md) (1)
+### [Планы](sections/sec_my4fcmcn_8luywt/_section.md) (2)
 То сё
 
+- [Парный косплей персонажей из Zenless Zone Zero с другом](sections/sec_my4fcmcn_8luywt/note_my4fivfl_bkqv30.md)
 - [Собрать сервер](sections/sec_my4fcmcn_8luywt/note_my4fd04j_cpemy7.md)
