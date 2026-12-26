@@ -13,9 +13,10 @@ Nya
 - [Телефон раскладушка](sections/sec_my47wfs5_oo60dn/note_my47xj3d_icen19.md)
 - [Графический планшет](sections/sec_my47wfs5_oo60dn/note_my47x7fh_jtf5l9.md)
 
-### [Памятные фоточки](sections/sec_my48c4na_zfdz7j/_section.md) (5)
+### [Памятные фоточки](sections/sec_my48c4na_zfdz7j/_section.md) (6)
 Фоточки и события которые попали на мою камеру
 
+- [Великий мыслитель](sections/sec_my48c4na_zfdz7j/note_my48r1qe_xo8orl.md) 🖼×2
 - [Хайповые друны](sections/sec_my48c4na_zfdz7j/note_my48og8o_jrhq84.md) 🖼×3
 - [Хайпойтин Викторович](sections/sec_my48c4na_zfdz7j/note_my48n6cz_mvdhji.md) 🖼×1
 - [Костян](sections/sec_my48c4na_zfdz7j/note_my48k3ol_i8f7w8.md) 🖼×1
