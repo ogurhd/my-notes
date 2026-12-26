@@ -32,5 +32,7 @@ Nya
 - [Членолёт и Корабль из пенопласта](sections/sec_my48c4na_zfdz7j/note_my48i8rv_7alzm6.md) 🖼×1
 - [Мы с Вовчиком и Владом на первых соревнованиях по футболу](sections/sec_my48c4na_zfdz7j/note_my48dv7g_4uxfrn.md) 🖼×2
 
-### [Путешествия](sections/sec_my4cb0z7_tbdlqs/_section.md) (0)
+### [Путешествия](sections/sec_my4cb0z7_tbdlqs/_section.md) (1)
 Туда сюда по миру
+
+- [Шанхай](sections/sec_my4cb0z7_tbdlqs/note_my4cd14j_owrjfd.md)
