@@ -40,3 +40,6 @@ Nya
 - [Великобритания](sections/sec_my4cb0z7_tbdlqs/note_my4clppu_dv1hjr.md)
 - [Хельсинки](sections/sec_my4cb0z7_tbdlqs/note_my4cdghe_cy79kk.md)
 - [Шанхай](sections/sec_my4cb0z7_tbdlqs/note_my4cd14j_owrjfd.md)
+
+### [Планы](sections/sec_my4fcmcn_8luywt/_section.md) (0)
+То сё
