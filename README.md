@@ -13,9 +13,10 @@ Nya
 - [Плюш тето](sections/sec_my47wfs5_oo60dn/note_my47yh74_bc95qw.md)
 - [Телефон раскладушка](sections/sec_my47wfs5_oo60dn/note_my47xj3d_icen19.md)
 
-### [Памятные фоточки](sections/sec_my48c4na_zfdz7j/_section.md) (15)
+### [Памятные фоточки](sections/sec_my48c4na_zfdz7j/_section.md) (16)
 Фоточки и события которые попали на мою камеру
 
+- [Новый год в Питере 2026](sections/sec_my48c4na_zfdz7j/note_my6lzf49_tvz9x2.md) 🖼×3
 - [I Семак би лайк](sections/sec_my48c4na_zfdz7j/note_my49wdpo_p9rq5z.md) 🖼×6
 - [Мэн кемпинг](sections/sec_my48c4na_zfdz7j/note_my49rb9x_sinbtj.md) 🖼×8
 - [ТЮФ](sections/sec_my48c4na_zfdz7j/note_my49pwim_xtdvlt.md) 🖼×2
