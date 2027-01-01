@@ -42,8 +42,11 @@ Nya
 - [Хельсинки](sections/sec_my4cb0z7_tbdlqs/note_my4cdghe_cy79kk.md)
 - [Шанхай](sections/sec_my4cb0z7_tbdlqs/note_my4cd14j_owrjfd.md)
 
-### [Планы](sections/sec_my4fcmcn_8luywt/_section.md) (2)
+### [Планы](sections/sec_my4fcmcn_8luywt/_section.md) (5)
 То сё
 
+- [Ии группой общаются со мной в дискорде](sections/sec_my4fcmcn_8luywt/note_myd2111m_29nc35.md)
+- [Ии играет в майн](sections/sec_my4fcmcn_8luywt/note_myd20pow_ncnq2m.md)
+- [Забить на всех и пробовать общаться и встречаться](sections/sec_my4fcmcn_8luywt/note_mycym4vf_fqiya1.md)
 - [Парный косплей персонажей из Zenless Zone Zero с другом](sections/sec_my4fcmcn_8luywt/note_my4fivfl_bkqv30.md)
 - [Собрать сервер](sections/sec_my4fcmcn_8luywt/note_my4fd04j_cpemy7.md)
