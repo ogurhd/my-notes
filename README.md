@@ -42,9 +42,10 @@ Nya
 - [Хельсинки](sections/sec_my4cb0z7_tbdlqs/note_my4cdghe_cy79kk.md)
 - [Шанхай](sections/sec_my4cb0z7_tbdlqs/note_my4cd14j_owrjfd.md)
 
-### [Планы](sections/sec_my4fcmcn_8luywt/_section.md) (6)
+### [Планы](sections/sec_my4fcmcn_8luywt/_section.md) (7)
 То сё
 
+- [Записатся к дерматологу и окулисту](sections/sec_my4fcmcn_8luywt/note_mydpuvvl_xagirt.md)
 - [красные прыщи и пятна постакне](sections/sec_my4fcmcn_8luywt/note_mydpsmu3_kngpr4.md)
 - [Ии группой общаются со мной в дискорде](sections/sec_my4fcmcn_8luywt/note_myd2111m_29nc35.md)
 - [Ии играет в майн](sections/sec_my4fcmcn_8luywt/note_myd20pow_ncnq2m.md)
